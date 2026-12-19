@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="99.964874mm"
+   height="43.767376mm"
+   viewBox="0 0 99.964871 43.767376"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.2 (5c3e80d, 2017-08-06)"
+   sodipodi:docname="Looke logo.svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.4"
+     inkscape:cx="247.72763"
+     inkscape:cy="124.39626"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1366"
+     inkscape:window-height="705"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Camada 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-41.073917,-117.73717)">
+    <g
+       id="g3729"
+       transform="matrix(0.26458333,0,0,0.26458333,-1.8520824,57.465216)">
+      <rect
+         id="rect3715"
+         height="165"
+         width="416"
+         class="st0"
+         y="235"
+         x="159"
+         style="fill:none" />
+      <g
+         aria-label="Looke"
+         transform="translate(159,360.9995)"
+         style="font-size:180px;font-family:LobsterTwo;fill:#0065cf"
+         id="text3717">
+        <path
+           d="m 64.26,-132.84 c -2.34,-0.18 -4.86,-0.36 -7.56,-0.36 -27.36,0 -53.46,19.62 -53.46,42.48 0,15.66 9,21.78 23.4,21.78 -4.32,-3.78 -8.28,-8.46 -8.28,-21.24 0,-16.38 10.08,-27.9 26.1,-32.4 V 4.14 c 1.44,-0.18 2.7,-0.18 4.14,-0.18 23.22,0 39.78,28.26 58.68,28.26 12.24,0 19.8,-8.64 19.8,-18.54 0,-1.62 -0.18,-3.24 -0.54,-4.86 -4.86,2.34 -9.36,3.6 -13.86,3.6 -20.34,0 -33.12,-12.6 -48.6,-16.02 v -128.7 z"
+           style="font-size:180px;font-family:LobsterTwo;fill:#0065cf"
+           id="path3731"
+           inkscape:connector-curvature="0" />
+        <path
+           d="m 122.7825,-90.9 c -27,0 -35.1,28.98 -35.1,50.04 0,30.96 17.64,41.94 33.66,41.94 19.44,0 30.78,-17.82 30.78,-47.34 0,-2.52 -0.18,-5.04 -0.18,-7.38 10.98,-1.8 22.86,-7.02 27.54,-14.76 l -2.7,-4.86 c -5.94,6.12 -14.76,10.8 -24.66,10.8 h -1.08 c -2.34,-16.02 -9.36,-28.44 -28.26,-28.44 z m 1.8,78.3 c -8.1,0 -17.46,-5.58 -17.46,-28.98 0,-17.64 5.4,-39.42 20.34,-39.42 5.4,0 10.08,2.88 12.96,11.16 -4.68,0.18 -7.2,2.16 -7.2,7.74 0,6.12 2.88,8.64 9.72,9 0.18,1.44 0.18,2.88 0.18,4.32 0,22.86 -5.94,36.18 -18.54,36.18 z"
+           style="font-size:180px;font-family:LobsterTwo;fill:#0065cf"
+           id="path3733"
+           inkscape:connector-curvature="0" />
+        <path
+           d="m 198.36844,-90.9 c -27,0 -35.1,28.98 -35.1,50.04 0,30.96 17.64,41.94 33.66,41.94 19.44,0 30.78,-17.82 30.78,-47.34 0,-2.52 -0.18,-5.04 -0.18,-7.38 10.98,-1.8 22.86,-7.02 27.54,-14.76 l -2.7,-4.86 c -5.94,6.12 -14.76,10.8 -24.66,10.8 h -1.08 c -2.34,-16.02 -9.36,-28.44 -28.26,-28.44 z m 1.8,78.3 c -8.1,0 -17.46,-5.58 -17.46,-28.98 0,-17.64 5.4,-39.42 20.34,-39.42 5.4,0 10.08,2.88 12.96,11.16 -4.68,0.18 -7.2,2.16 -7.2,7.74 0,6.12 2.88,8.64 9.72,9 0.18,1.44 0.18,2.88 0.18,4.32 0,22.86 -5.94,36.18 -18.54,36.18 z"
+           style="font-size:180px;font-family:LobsterTwo;fill:#0065cf"
+           id="path3735"
+           inkscape:connector-curvature="0" />
+        <path
+           d="M 241.01437,-123.48 V 0 h 18 v -38.16 c 3.6,-10.26 8.46,-13.86 14.76001,-13.86 5.94,0 11.33999,3.24 11.33999,15.84 0,2.34 -0.18,14.76 -0.18,16.74 0,11.16 5.76,20.52 20.34001,20.52 7.38,0 19.44,-2.34 25.01999,-33.3 h -6.66 c -2.88,13.68 -7.2,19.62 -13.5,19.62 -6.29999,0 -7.02,-6.12 -7.02,-9.36 0,-2.88 0.54001,-10.8 0.54001,-15.66 0,-11.7 -3.06,-28.08 -24.48001,-28.08 h -1.8 l 30.06,-24.3 h -17.46 l -30.96,29.34 V -126 Z"
+           style="font-size:180px;font-family:LobsterTwo;fill:#0065cf"
+           id="path3737"
+           inkscape:connector-curvature="0" />
+        <path
+           d="m 379.62,-67.5 c 0,-19.08 -12.06,-23.4 -23.94,-23.4 -25.92,0 -34.38,30.24 -34.38,50.4 0,30.42 18.18,41.58 34.38,41.58 13.32,0 25.38,-7.2 25.38,-18 0,-1.26 -0.18,-2.88 -0.36,-4.5 -4.5,6.48 -11.7,8.82 -19.44,8.82 -10.26,0 -18.9,-4.32 -20.7,-23.4 24.3,-2.7 39.06,-14.76 39.06,-31.5 z m -39.24,24.48 c 0,-17.64 6.12,-39.06 18.72,-39.06 5.76,0 9,3.78 9,12.78 0,13.5 -10.8,23.58 -27.72,26.28 z"
+           style="font-size:180px;font-family:LobsterTwo;fill:#0065cf"
+           id="path3739"
+           inkscape:connector-curvature="0" />
+      </g>
+    </g>
+  </g>
+  <style
+     id="style3699"
+     type="text/css">
+	.st0{fill:none;}
+	.st1{fill:#0065CF;}
+	.st2{font-family:'LobsterTwo';}
+	.st3{font-size:180px;}
+</style>
+</svg>

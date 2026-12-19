@@ -1,0 +1,10 @@
+{
+  "name": "playnow",
+  "productName": "Play Now",
+  "version": "1.0.0",
+  "description": "Play Now — launcher de jogos com experiência de console",
+  "main": "main.cjs",
+  "author": "Play Now",
+  "license": "SEE LICENSE IN THIRD_PARTY_NOTICES.md",
+  "private": true
+}

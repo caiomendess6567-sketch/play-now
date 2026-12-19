@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "Play Now",
+  "short_name": "Play Now",
+  "description": "Seu launcher pessoal de jogos com experiência de console.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#0b0f1a",
+  "background_color": "#0b0f1a",
+  "icons": [
+    { "src": "/icons/playnow-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/playnow-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

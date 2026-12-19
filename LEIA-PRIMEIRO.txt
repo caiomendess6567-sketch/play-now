@@ -1,0 +1,43 @@
+PLAY NOW — PROJETO COMPLETO (CÓDIGO-FONTE)
+
+Este ZIP contém o código atual, imagens, vídeo, ícones, testes e arquivos de
+preparação para Windows, além do manifesto de instalação pelo navegador no celular.
+Não é um APK nem um instalador. Não contém dependências instaladas, arquivos
+gerados, metadados do repositório, senhas, tokens ou sessões de usuário.
+
+PARA EXECUTAR O PROJETO
+1. Instale Node.js compatível com as dependências atuais (Node.js 22.12+ ou 24 LTS)
+   e Bun.
+2. Extraia a pasta PlayNow.
+3. Abra um terminal nessa pasta e execute:
+   bun install
+   bun run dev
+4. Abra o endereço exibido no terminal.
+5. Para executar os testes: bun run test
+
+DEPENDÊNCIAS EXTERNAS
+Microsoft/Xbox, Steam, GeForce NOW e outros serviços continuam dependendo
+de internet, contas e requisitos oficiais dos respectivos provedores.
+A biblioteca Steam usa STEAM_WEB_API_KEY quando configurada no ambiente do
+servidor. Nenhuma chave privada está incluída neste ZIP.
+As imagens locais NÃO tornam login nem transmissão de jogos disponíveis offline.
+
+CELULAR
+A versão existente é instalada pelo navegador, não por APK. O manifesto
+solicita orientação horizontal; o iPhone pode exigir rotação manual.
+Consulte MOBILE.md para limitações e instalação. Para distribuição,
+é necessária hospedagem HTTPS com suporte às funções do servidor.
+
+WINDOWS
+A pasta desktop contém a aplicação Electron, ícones, configuração de geração
+do servidor Node e roteiro NSIS do instalador. O script build-windows.sh
+prepara arquivos em /tmp/pwbuild em um ambiente Bash com rsync; não é, sozinho,
+um comando completo de geração do instalador. Electron/packager e NSIS
+precisam ser provisionados separadamente para empacotar e gerar o Setup.
+
+AVISOS
+Os documentos históricos podem mencionar contagens antigas de testes,
+saídas de geração ou etapas pendentes. O código e esta orientação prevalecem.
+Não foi gerado ou testado APK. Este pacote foi conferido quanto à integridade
+e presença dos arquivos, sem repetir testes reais de streaming ou instalação.
+Preserve THIRD_PARTY_NOTICES.md e as obrigações de licença aplicáveis.
